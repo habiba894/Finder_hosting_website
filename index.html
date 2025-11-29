@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Finder</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+<!-- Swiper CSS -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container">
+        <div id="menu-toggle">
+  <i class="fa-solid fa-bars"></i>
+</div>
+      <div class="logo">
+        <svg xmlns="http://www.w3.org/2000/svg" width="35" height="34"><path d="M34.5 16.894v10.731c0 3.506-2.869 6.375-6.375 6.375H17.5h-.85C7.725 33.575.5 26.138.5 17c0-9.35 7.65-17 17-17s17 7.544 17 16.894z" fill="currentColor"></path><g fill-rule="evenodd"><path d="M17.5 13.258c-3.101 0-5.655 2.554-5.655 5.655s2.554 5.655 5.655 5.655 5.655-2.554 5.655-5.655-2.554-5.655-5.655-5.655zm-9.433 5.655c0-5.187 4.246-9.433 9.433-9.433s9.433 4.246 9.433 9.433a9.36 9.36 0 0 1-1.569 5.192l2.397 2.397a1.89 1.89 0 0 1 0 2.671 1.89 1.89 0 0 1-2.671 0l-2.397-2.397a9.36 9.36 0 0 1-5.192 1.569c-5.187 0-9.433-4.246-9.433-9.433z" fill="#000" fill-opacity=".05"></path><g fill="#fff"><path d="M17.394 10.153c-3.723 0-6.741 3.018-6.741 6.741s3.018 6.741 6.741 6.741 6.741-3.018 6.741-6.741-3.018-6.741-6.741-6.741zM7.347 16.894A10.05 10.05 0 0 1 17.394 6.847 10.05 10.05 0 0 1 27.44 16.894 10.05 10.05 0 0 1 17.394 26.94 10.05 10.05 0 0 1 7.347 16.894z"></path><path d="M23.025 22.525c.645-.645 1.692-.645 2.337 0l3.188 3.188c.645.645.645 1.692 0 2.337s-1.692.645-2.337 0l-3.187-3.187c-.645-.646-.645-1.692 0-2.337z"></path></g></g><path d="M23.662 14.663c2.112 0 3.825-1.713 3.825-3.825s-1.713-3.825-3.825-3.825-3.825 1.713-3.825 3.825 1.713 3.825 3.825 3.825z" fill="#fff"></path><path fill-rule="evenodd" d="M23.663 8.429a2.41 2.41 0 0 0-2.408 2.408 2.41 2.41 0 0 0 2.408 2.408 2.41 2.41 0 0 0 2.408-2.408 2.41 2.41 0 0 0-2.408-2.408zm-5.242 2.408c0-2.895 2.347-5.242 5.242-5.242s5.242 2.347 5.242 5.242-2.347 5.242-5.242 5.242-5.242-2.347-5.242-5.242z" fill="currentColor"></path></svg>
+        <span class="logo-text">Finder</span>
+      </div>
+      <nav id="nav-menu">
+<h3>Brose Finder</h3>
+<div id="menu-close">
+  <i class="fa-solid fa-xmark"></i>
+</div>
+       <ul>
+  <li class="dropdown">
+    <a href="#" class="dropdown-toggle">Home <i class="fa-solid fa-angle-down"></i></a>
+    <ul class="dropdown-content">
+      <li>
+        <a href="#">Real Estate</a>
+        <span>Property listings directory</span>
+      </li>
+      <li>
+        <a href="#">Cars</a>
+        <span>Vehicle sales listings</span>
+      </li>
+      <li>
+        <a href="#">Contractors</a>
+        <span>Professional services directory</span>
+      </li>
+      <li>
+        <a href="#">Doctors</a>
+        <span>Medical professionals listings</span>
+      </li>
+      <li>
+        <a href="#">Events</a>
+        <span>Upcoming events listings</span>
+      </li>
+      <li>
+        <a href="#">City Guide</a>
+        <span>Local places directory</span>
+      </li>
+    </ul>
+  </li>
+</ul>
+        <a href="#">Listings <i class="fa-solid fa-angle-down"></i></a>
+        <a href="#">Account <i class="fa-solid fa-angle-down"></i></a>
+        <a href="#">Pages <i class="fa-solid fa-angle-down"></i></a>
+        <a href="#">Docs </a>
+        <a href="#">Components</a>
+      </nav>
+      <div class="action">
+        <div class="icon">
+    <div class="iconBox">
+    <i class="fa-regular fa-user"></i>
+</div>
+<div class="iconBox">
+<img id="icon" src="imgs/sun.ico" alt="" width="20px">
+</div>
+</div>
+      <button class="join-btn"> + Join Pro Network</button>
+      </div>
+    </div>
+  </header>
+ <section class="hero">
+  <div class="heroImg left">
+    <img src="imgs/girl.png" alt="" width="300px" />
+  </div>
+  <div class="hero-content">
+    <h1>Explore top-rated <br /> certified pros nearby</h1>
+    <div class="search-box">
+      <div class="input-combined">
+        <div class="inputIcon">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" placeholder="What service do you need?" />
+        </div>
+        <div class="inputIcon">
+          <i class="fas fa-location-dot"></i>
+          <input type="text" placeholder="Zip code" />
+        </div>
+      </div>
+      <div class="search-btn">
+        <button>Search</button>
+      </div>
+    </div>
+    <div class="categories">
+      <button>Handyperson</button>
+      <button>Electrician</button>
+      <button>Plumbing</button>
+      <button>Landscaping</button>
+      <button>Roofing</button>
+    </div>
+  </div>
+  <div class="heroImg right">
+    <img src="imgs/hero (2).png" width="300px" alt="" />
+  </div>
+</section>
+
+<section class="swiper-section">
+  <h2 class="slider-title">Top Services</h2>
+  <div class="swiper">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide">
+        <img src="imgs/floor.png" alt="" id="swiper_icon1" />
+        <p>Flooring</p>
+      </div>
+      <div class="swiper-slide">
+        <img src="imgs/vacuum.png" alt="" id="swiper_icon2" />
+        <p>Cleaning</p>
+      </div>
+      <div class="swiper-slide">
+        <img src="imgs/paint-roller.png" alt="" id="swiper_icon3" />
+        <p>Painting</p>
+      </div>
+      <div class="swiper-slide">
+        <img src="imgs/water.png" alt="" id="swiper_icon4" />
+        <p>Plumbing</p>
+      </div>
+      <div class="swiper-slide">
+        <img src="imgs/plug.png" alt="" id="swiper_icon5" />
+        <p>Electrician</p>
+      </div>
+      <div class="swiper-slide">
+        <img src="imgs/roof.png" alt="" id="swiper_icon6" />
+        <p>Roofing</p>
+      </div>
+      <div class="swiper-slide">
+        <img src="imgs/carpentry.png" alt="" id="swiper_icon7" />
+        <p>Carpentry</p>
+      </div>
+    </div>
+    <div class="swiper-button-prev"></div>
+    <div class="swiper-button-next"></div>
+  </div>
+</section>
+<section class="popularProject">
+  <div class="project">
+    <div class="projectHeading">
+      <h2>Browse pros in your area</h2>
+      <div class="view">View all <i class="fa-solid fa-angle-right"></i></div>
+    </div>
+
+    <div class="iconBox">
+      <img src="imgs/floor.png" id="icon1" alt="" width="20px" />
+      <p>Flooring</p>
+    </div>
+    <div class="iconBox">
+      <img src="imgs/cement-truck_2251285.png" id="icon2" alt="" width="20px" />
+      <p>Concrete</p>
+    </div>
+    <div class="iconBox">
+      <img src="imgs/vacuum.png" id="icon3" alt="" width="20px" />
+      <p>Cleaning</p>
+    </div>
+    <div class="iconBox">
+      <img src="imgs/man.png" id="icon4" alt="" width="20px" />
+      <p>Handyperson</p>
+    </div>
+    <div class="iconBox">
+      <img src="imgs/paint-roller.png" id="icon5" alt="" width="20px" />
+      <p>Painting</p>
+    </div>
+    <div class="iconBox">
+      <img src="imgs/water.png" id="icon6" alt="" width="20px" />
+      <p>Plumbing</p>
+    </div>
+    <div class="iconBox">
+      <img src="imgs/flea-control.png" id="icon7" alt="" width="20px" />
+      <p>Pest control</p>
+    </div>
+    <div class="iconBox">
+      <img src="imgs/heater.png" id="icon8" alt="" width="20px" />
+      <p>Heating & Furnace</p>
+    </div>
+    <div class="iconBox">
+      <img src="imgs/plug.png" id="icon9" alt="" width="20px" />
+      <p>Electrician</p>
+    </div>
+    <div class="iconBox">
+      <img src="imgs/roof.png" id="icon10" alt="" width="20px" />
+      <p>Roofing</p>
+    </div>
+    <div class="iconBox">
+      <img src="imgs/carpentry.png" id="icon11" alt="" width="20px" />
+      <p>Carpentry</p>
+    </div>
+    <div class="iconBox">
+      <img src="imgs/nature.png" id="icon12" alt="" width="20px" />
+      <p>Landscaping</p>
+    </div>
+  </div>
+</section>
+
+  <!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script>
+  const swiper = new Swiper(".swiper", {
+    slidesPerView: 4,
+    spaceBetween: 20,
+    loop: true,
+    autoplay: {
+      delay: 2000,
+    },
+    navigation: {
+  nextEl: ".swiper-button-next",
+  prevEl: ".swiper-button-prev",
+},
+    breakpoints: {
+      768: {
+        slidesPerView: 3,
+      },
+      480: {
+        slidesPerView: 2,
+      },
+      300: {
+        slidesPerView: 2,
+      },
+    },
+  });
+</script>
+<section class="sec1">
+  <div class="hero-left-section">
+    <div class="hero-box">
+      <div class="circle-bg"></div>
+      <h2>Get matched<br>with local pros</h2>
+      <p>for your next home project.</p>
+    </div>
+    <img src="imgs/banner.png" alt="House Image" class="house-img">
+  </div>
+  <div class="hero-right-section">
+    <div class="rightBox">
+      <h2>Popular projects near you</h2>
+      <div class="View">View all <i class="fa-solid fa-angle-right"></i></div>
+    </div>
+    <div class="projectcontainer">
+<div class="project">
+  <div class="project-left">
+    <img src="imgs/th01.jpg" alt="Service Image" width="100px">
+  </div>
+  <div class="project-right">
+    <h2>Decks & Porches</h2>
+    <div class="bottom">
+      <p> <i class="fa-solid fa-star"></i>4.7 <span>(95)</span></p>
+      <p>From $1,890</p>
+    </div>
+  </div>
+</div>
+<div class="project">
+  <div class="project-left">
+    <img src="imgs/th02.jpg" alt="Service Image" width="100px">
+  </div>
+  <div class="project-right">
+    <h2>Roof repair</h2>
+    <div class="bottom">
+      <p> <i class="fa-solid fa-star"></i>4.5 <span>(48)</span></p>
+      <p>From $1,120</p>
+    </div>
+  </div>
+</div>
+<div class="project">
+  <div class="project-left">
+    <img src="imgs/th03.jpg" alt="Service Image" width="100px">
+  </div>
+  <div class="project-right">
+    <h2>Appliance repair</h2>
+    <div class="bottom">
+      <p> <i class="fa-solid fa-star"></i>4.8 <span>(113)</span></p>
+      <p>From $120</p>
+    </div>
+  </div>
+</div>
+<div class="project">
+  <div class="project-left">
+    <img src="imgs/th04.jpg" alt="Service Image" width="100px">
+  </div>
+  <div class="project-right">
+    <h2>Gutter service</h2>
+    <div class="bottom">
+      <p> <i class="fa-solid fa-star"></i>5.0<span>(73)</span></p>
+      <p>From $390</p>
+    </div>
+  </div>
+</div>
+<div class="project">
+  <div class="project-left">
+    <img src="imgs/th05.jpg" alt="Service Image"  width="100px">
+  </div>
+  <div class="project-right">
+    <h2>Home cleaning</h2>
+    <div class="bottom">
+      <p> <i class="fa-solid fa-star"></i>4.9 <span>(256)</span></p>
+      <p>From $75</p>
+    </div>
+  </div>
+</div>
+<div class="project">
+  <div class="project-left">
+    <img src="imgs/th06.jpg" alt="Service Image" width="100px">
+  </div>
+  <div class="project-right">
+    <h2>Fence repair</h2>
+    <div class="bottom">
+      <p>  <i class="fa-solid fa-star"></i>4.8 <span>(29)</span></p>
+      <p>From $205</p>
+    </div>
+  </div>
+</div>
+    </div>
+  </div>
+</section>
+<section class="sec2">
+  <div class="rightSection">
+<div class="Top">
+    <h2>Popular home projects</h2>
+      <div class="View">View all <i class="fa-solid fa-angle-right"></i></div>
+  </div>
+  <div class="projectWrapper">
+<div class="projectt">
+<div class="projectHeader">
+    <img src="imgs/th05.jpg" alt="">
+    <div class="overlay"></div>
+    <h3>One-time cleaning service</h3>
+    <i class="fa-regular fa-heart"></i>
+</div>
+    <div class="projectbody">
+<div class="leftProjectBody">
+    <i class="fa-solid fa-star"></i>
+    <p>4.9 <span class="s1">(265)</span>
+    <span class="s2">From $80</span>
+    </p>
+</div>
+<div class="rightProjectBody">
+<button>Book Now</button>
+</div>
+    </div>
+</div>
+<div class="projectt">
+<div class="projectHeader">
+    <img src="imgs/man (2).png" alt="">
+    <div class="overlay"></div>
+    <h3>Handyperson for small projects</h3>
+    <i class="fa-regular fa-heart"></i>
+</div>
+    <div class="projectbody">
+<div class="leftProjectBody">
+    <i class="fa-solid fa-star"></i>
+    <p class="p1">4.7 <span>(63)</span>
+   <span class="s2">From $250</span>
+    </p> 
+</div>
+<div class="rightProjectBody">
+<button>Book Now</button>
+</div>
+    </div>
+</div>
+<div class="projectt">
+<div class="projectHeader">
+    <img src="imgs/th06.jpg" alt="">
+    <div class="overlay"></div>
+    <h3>Fence installation & repair</h3>
+    <i class="fa-regular fa-heart"></i>
+</div>
+    <div class="projectbody">
+<div class="leftProjectBody">
+    <i class="fa-solid fa-star"></i>
+    <p class="p1">4.8 <span>(29)</span>
+    <span class="s2">From $310</span>
+    </p>
+</div>
+<div class="rightProjectBody">
+<button>Book Now</button>
+</div>
+    </div>
+</div>
+  </div>
+  </div>
+</section>
+<section class="sec3">
+<div class="Title">
+  <h4>Expert advice</h4>
+  <div class="View">View all <i class="fa-solid fa-angle-right"></i></div>
+</div>
+<div class="Allcontainers">
+<div class="container">
+  <div class="rightContainer">
+    <img src="imgs/01.jpg" alt="" width="100px">
+  </div>
+  <div class="leftContainer">
+    <span>Cleaning</span>
+    <h4>Expert advice from masters of cleanliness</h4>
+    <p>Unlock the secrets to a spotless home with tips from cleaning <br>
+    professionals. From tackling stubborn...</p>
+    <time datetime="">Oct 19, 2024</time>
+  </div>
+</div>
+<div class="container">
+  <div class="rightContainer">
+    <img src="imgs/02.jpg" alt="">
+  </div>
+  <div class="leftContainer">
+    <span>Flooring</span>
+    <h4>How to quickly clean laminate flooring</h4>
+    <p>Unlock the secrets to a spotless home with tips from cleaning <br>
+    professionals. From tackling stubborn...</p>
+    <time datetime="">Sep 13, 2024</time>
+  </div>
+</div>
+<div class="container">
+  <div class="rightContainer">
+    <img src="imgs/03.jpg" alt="">
+  </div>
+  <div class="leftContainer">
+    <span>Air Conditioning</span>
+    <h4>Choose air conditioner with air ionization</h4>
+    <p>Unlock the secrets to a spotless home with tips from cleaning <br>
+    professionals. From tackling stubborn...</p>
+    <time datetime="">Sep 05, 2024</time>
+  </div>
+</div>
+<div class="container">
+  <div class="rightContainer">
+    <img src="imgs/04.jpg" alt="">
+  </div>
+  <div class="leftContainer">
+    <span>Landscaping</span>
+    <h4>Landspacing ideas from top local experts</h4>
+    <p>Unlock the secrets to a spotless home with tips from cleaning <br>
+    professionals. From tackling stubborn...</p>
+    <time datetime="">Aug 26, 2024</time>
+  </div>
+</div>
+</div>
+</section>
+<section class="sec4">
+<div class="titleSection">
+<h5>How it works</h5>
+<p>Effortlessly find, Connect ,and hire the perfect contractor for your job- all in <br>just three easy steps.</p>
+</div>
+<div class="iconCards">
+<div class="iconCard">
+  <img src="imgs/job-search.png" id="icon13" alt="" width="40px">
+  <h5>Explore</h5>
+  <p>Browse through our curated list of contractors.</p>
+</div>
+<div class="iconCard">
+  <img src="imgs/testimonial.png" id="icon14" alt="" width="40px">
+  <h5>Connect</h5>
+  <p>Connect with them through our platform.</p>
+</div>
+<div class="iconCard">
+  <img src="imgs/data-entry.png" id="icon15" alt="" width="40px">
+  <h5>get quotes and hire</h5>
+  <p>Recieve quotes from interested contractors.</p>
+</div>
+</div>
+</section>
+  <section class="sec5">
+  <div class="Allsections">
+    <div class="left-section">
+      <h2>Grow your business with us.<br>Become a Pro today</h2>
+      <div class="Buttons">
+<button class="add-business">+ Add business</button>
+      <button class="learn-more">Learn more →</button>
+      </div>
+    </div>
+    <div class="right-section">
+      <div class="circle">
+       <!-- <span>Feature your business · Get more customers · Feature your business ·</span>-->
+      </div>
+    </div>
+  </div>
+</section>
+<section class="sec6">
+  <div class="appSection">
+    <div class="app-content">
+      <h1>Get Finder App</h1>
+      <p>Explore top-rated certified pros</p>
+      <div class="buttons">
+        <a href="#" class="store-btn-Apple">
+   <i class="fa-brands fa-apple"></i>
+  <span>App Store</span>
+</a>
+        <a href="#" class="store-btn-Google">
+          <img src="imgs/google-play (1).png" alt="" width="20px">
+          <span>Google play</span>
+          </a>
+      </div>
+    </div>
+    <div class="phones-img">
+      <img src="imgs/app-cta.png" alt="phones" />
+    </div>
+  </div>
+  </section>
+<section class="pricing">
+  <div class="pricing-header">
+    <h2>Common pricing references</h2>
+    <div class="view-all">View all <i class="fa-solid fa-angle-right"></i></div>
+  </div>
+  <div class="cards">
+    <div class="price-card">
+      <div class="img-wrapper">
+        <img src="imgs/the4.jpg" alt="">
+      </div>
+      <div class="card-content">
+        <h4>Cleaning up after repairs</h4>
+        <div class="rating-price">
+          <p class="rating"><i class="fa-solid fa-star"></i> 4.5</p> <span class="count">(63)</span>
+          <p class="price">From $150</p>
+        </div>
+        <button class="book-btn">Book now</button>
+      </div>
+    </div>
+    <div class="price-card">
+      <div class="img-wrapper">
+        <img src="imgs/th02.jpg" alt="">
+      </div>
+      <div class="card-content">
+        <h4>Installation of flat roofs</h4>
+        <div class="rating-price">
+          <p class="rating"><i class="fa-solid fa-star"></i> 4.3</p> <span class="count">(18)</span>
+          <p class="price">From $1870</p>
+        </div>
+        <button class="book-btn">Book now</button>
+      </div>
+    </div>
+    <div class="price-card">
+      <div class="img-wrapper">
+        <img src="imgs/th06.jpg" alt="">
+      </div>
+      <div class="card-content">
+        <h4>Handyperson for small projects</h4>
+        <div class="rating-price">
+          <p class="rating"><i class="fa-solid fa-star"></i> 4.7 </p><span class="count">(35)</span>
+          <p class="price">From $230</p>
+        </div>
+        <button class="book-btn">Book now</button>
+      </div>
+    </div>
+    <div class="price-card">
+      <div class="img-wrapper">
+        <img src="imgs/07.jpg" alt="">
+      </div>
+      <div class="card-content">
+        <h4>One-time cleaning service</h4>
+        <div class="rating-price">
+          <p class="rating"><i class="fa-solid fa-star"></i> 4.9</p><span class="count">(127)</span>
+          <p class="price">From $120</p>
+        </div>
+        <button class="book-btn">Book now</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <footer class="footer">
+  <div class="subscribe-section">
+    <p><i class="fa-regular fa-envelope"></i> Subscribe to our newsletter</p>
+    <button class="subscribe-btn">Subscribe</button>
+    <p class="help">Need help? <a href="#">Contact us</a></p>
+  </div>
+  <div class="footer-main">
+    <div class="footer-left">
+      <div class="logo1"> 
+        <svg xmlns="http://www.w3.org/2000/svg" width="35" height="34"><path d="M34.5 16.894v10.731c0 3.506-2.869 6.375-6.375 6.375H17.5h-.85C7.725 33.575.5 26.138.5 17c0-9.35 7.65-17 17-17s17 7.544 17 16.894z" fill="currentColor"></path><g fill-rule="evenodd"><path d="M17.5 13.258c-3.101 0-5.655 2.554-5.655 5.655s2.554 5.655 5.655 5.655 5.655-2.554 5.655-5.655-2.554-5.655-5.655-5.655zm-9.433 5.655c0-5.187 4.246-9.433 9.433-9.433s9.433 4.246 9.433 9.433a9.36 9.36 0 0 1-1.569 5.192l2.397 2.397a1.89 1.89 0 0 1 0 2.671 1.89 1.89 0 0 1-2.671 0l-2.397-2.397a9.36 9.36 0 0 1-5.192 1.569c-5.187 0-9.433-4.246-9.433-9.433z" fill="#000" fill-opacity=".05"></path><g fill="#fff"><path d="M17.394 10.153c-3.723 0-6.741 3.018-6.741 6.741s3.018 6.741 6.741 6.741 6.741-3.018 6.741-6.741-3.018-6.741-6.741-6.741zM7.347 16.894A10.05 10.05 0 0 1 17.394 6.847 10.05 10.05 0 0 1 27.44 16.894 10.05 10.05 0 0 1 17.394 26.94 10.05 10.05 0 0 1 7.347 16.894z"></path><path d="M23.025 22.525c.645-.645 1.692-.645 2.337 0l3.188 3.188c.645.645.645 1.692 0 2.337s-1.692.645-2.337 0l-3.187-3.187c-.645-.646-.645-1.692 0-2.337z"></path></g></g><path d="M23.662 14.663c2.112 0 3.825-1.713 3.825-3.825s-1.713-3.825-3.825-3.825-3.825 1.713-3.825 3.825 1.713 3.825 3.825 3.825z" fill="#fff"></path><path fill-rule="evenodd" d="M23.663 8.429a2.41 2.41 0 0 0-2.408 2.408 2.41 2.41 0 0 0 2.408 2.408 2.41 2.41 0 0 0 2.408-2.408 2.41 2.41 0 0 0-2.408-2.408zm-5.242 2.408c0-2.895 2.347-5.242 5.242-5.242s5.242 2.347 5.242 5.242-2.347 5.242-5.242 5.242-5.242-2.347-5.242-5.242z" fill="currentColor"></path></svg>
+        <h3>Finder</h3>
+      </div>
+      <p class="desc">Connecting you with reliable local <br> contractors for all your service needs.</p>
+      <div class="Footer-icons">
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-facebook-f"></i>
+        <i class="fa-brands fa-x-twitter"></i>
+      </div>
+    </div>
+    <div class="footer-links">
+      <div class="column">
+        <h4>Popular categories</h4>
+        <ul>
+          <li>Air conditioning</li>
+          <li>Painting</li>
+          <li>Electrician</li>
+          <li>Concrete</li>
+          <li>Plumbing</li>
+          <li>Roofing</li>
+        </ul>
+      </div>
+      <div class="column">
+        <ul>
+          <li>Cleaning</li>
+          <li>Heating & furnace</li>
+          <li>Carpentry</li>
+          <li>Flooring</li>
+          <li>Pest control</li>
+          <li>Landscaping</li>
+        </ul>
+      </div>
+      <div class="column">
+        <h4>Company</h4>
+        <ul>
+          <li>About</li>
+          <li>Press & announcements</li>
+          <li>Careers at Finder</li>
+          <li>Contact us</li>
+          <li>Terms of use</li>
+          <li>Privacy</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="cities">
+      <span>Top cities</span>
+      <ul>
+        <li>New York</li>
+        <li>Chicago</li>
+        <li>Indianapolis</li>
+        <li>Boston</li>
+        <li>Atlanta</li>
+        <li>Cincinnati</li>
+        <li>Los Angeles</li>
+        <li>Dallas</li>
+        <li>Pittsburgh</li>
+        <li>Tampa</li>
+      </ul>
+    </div>
+    <div class="rights">
+      <p>© All rights reserved. Made by  <span>Createx Studio</span></p>
+      <div class="payment-icons">
+        <img src="imgs/visa-dark-mode.svg" alt="" width="50px">
+        <img src="imgs/mastercard.svg" alt="" width="50px">
+        <img src="imgs/paypal-dark-mode.svg" alt="" width="50px">
+        <img src="imgs/google-pay-dark-mode.svg" alt="" width="50px">
+        <img src="imgs/apple-pay-dark-mode (1).svg" alt="" width="50px">
+      </div>
+    </div>
+  </div>
+</footer>
+<div class="sidebar">
+  <h3>Customize Colors</h3>
+
+  <div class="color-item">
+    <label>Primary Color:</label>
+    <div id="primaryDisplay" class="color-display"></div>
+    <input type="color" id="primaryColor" hidden>
+    <span id="primaryCode"></span>
+  </div>
+
+  <div class="color-item">
+  <label>Info Color:</label>
+  <div id="infoDisplay" class="color-display"></div>
+  <input type="color" id="infoColor" hidden>
+  <span id="infoCode"></span>
+</div>
+
+  <div class="color-item">
+    <label>
+      RTL Mode:
+      <input type="checkbox" id="rtlSwitch">
+    </label>
+  </div>
+
+  <button id="resetBtn">Reset</button>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
